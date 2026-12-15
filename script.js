@@ -25,7 +25,7 @@ const foods=[
  ["Silken tofu",150,7,4,4,0.2],["Chickpeas, canned with liquid",178,9,40,2,7.8]
 ];
 const names=["Protein","Carbs","Fat","Fibre"];
-const colors=["#cbf28a","#81d9cd","#ffb483","#d3b6ff"];
+const colors=["#e8a6bd","#f4b8c8","#f7c9d8","#d9a7c7"];
 const $=id=>document.getElementById(id);
 function el(tag,text){const item=document.createElement(tag);item.textContent=text;return item}
 const state={custom:[],rows:[[0,150],[1,103],[2,146]],demo:true,plan:{},done:[]};
