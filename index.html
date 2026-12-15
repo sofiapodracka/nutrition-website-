@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fieldfare | Nutrition studio</title><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script></head>
+<body>
+<aside><strong><i>✳</i> Fieldfare</strong><nav>
+<a href="#overview">◫ &nbsp; Overview</a><a href="#calculator">＋ &nbsp; Calculator</a><a href="#ideas">◇ &nbsp; Meal finder</a><a href="#week">▦ &nbsp; Weekly plan</a><a href="#shopping">☷ &nbsp; Shopping list</a></nav><small>Student project<br>Noemi, Sofi, Miška & Felix</small></aside>
+<main id="overview">
+<header><div><small>FIELDFARE &nbsp; / &nbsp; NUTRITION STUDIO</small><h1>Meal overview</h1></div><a class="pill" href="#week">Plan your week ↗</a></header>
+<section class="hero"><div><small id="mode"></small><h2>Nutrition breakdown</h2><div id="stats" aria-live="polite"></div><p>Grams in the foods below. Fibre is included in carbohydrates.</p></div><div class="ring"><div>Macro mix<br><small>BY WEIGHT</small></div></div></section>
+<section id="calculator"><div class="row"><h2>Nutrition calculator</h2><button id="empty">Clear foods</button></div>
+<form id="entry"><label>Food<select id="food"></select></label><label>Weight (g)<input id="grams" type="number" min="0.1" max="99999" step="0.1" required value="100"></label><button class="pill">＋ Add food</button></form>
+<div id="rows"></div>
+<details><summary>Use values from a food label</summary><form id="custom"><label>Food name<input required maxlength="45" pattern=".*\S.*"></label><button class="pill">Save food</button></form><p>Enter grams per 100 g, including fibre in total carbohydrate.</p></details>
+<p>Estimates based on <a href="https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html">Health Canada food tables</a> and your entries. Trace amounts count as zero. These totals describe ingredients, not personal daily targets.</p></section>
+<section id="ideas"><small>QUESTIONNAIRE</small><h2>Find a meal</h2>
+<div class="filters"><label>Preparation<select id="prep"><option>Any method</option><option>No cooking</option><option>Cooking</option></select></label>
+<label>Preference<select id="diet"><option>All recipes</option><option>Plant-based</option></select></label>
+<label>Avoid ingredients<input id="avoid" placeholder="Milk, egg, soy"></label></div>
+<p>Comma-separated words filter listed ingredients only. Check labels and cross-contact separately for allergies.</p>
+<div id="recipes"></div></section>
+<section id="week"><small>MONDAY — SUNDAY</small><h2>Weekly plan</h2><p>Choose from your filtered recipes. Existing selections stay until you change them. The shopping list updates automatically.</p><div id="schedule"></div></section>
+<section id="shopping"><h2>Shopping list</h2><div id="items"></div></section>
+<footer id="status">Saved in this browser on this device.</footer>
+</main></body></html>
