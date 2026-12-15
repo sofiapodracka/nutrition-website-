@@ -132,3 +132,14 @@ for(const id of ["prep","diet","avoid"])$(id).oninput=planner;
 function highlight(){document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("active",a.hash===(location.hash||"#overview")))}
 window.onhashchange=highlight;
 highlight();render();planner();shopping();
+function toggleDarkMode() {
+    document.body.classList.toggle("dark-mode");
+
+    const button = document.getElementById("darkModeBtn");
+
+    if (document.body.classList.contains("dark-mode")) {
+        button.textContent = "☀️ Light Mode";
+    } else {
+        button.textContent = "🌙 Dark Mode";
+    }
+}

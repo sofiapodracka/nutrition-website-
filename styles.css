@@ -64,3 +64,47 @@ section,.hero{padding:20px}
 .ring{width:150px}
 #rows .row span{flex-basis:100%}
 }
+/* Dark mode button */
+#darkModeBtn {
+    background: #193c32;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 25px;
+    margin-bottom: 20px;
+}
+
+/* Dark mode */
+body.dark-mode {
+    --ink: #edf5ef;
+    --border: #40564c;
+    background: #101914;
+    color: #edf5ef;
+    color-scheme: dark;
+}
+
+body.dark-mode aside,
+body.dark-mode section:not(.hero) {
+    background: #1b2b23;
+    color: white;
+}
+
+body.dark-mode input,
+body.dark-mode select {
+    background: #263b30;
+    color: white;
+}
+
+body.dark-mode p,
+body.dark-mode label,
+body.dark-mode small,
+body.dark-mode footer {
+    color: #c4d8cb;
+}
+
+body.dark-mode .pill,
+body.dark-mode #darkModeBtn,
+body.dark-mode nav a:hover,
+body.dark-mode nav a.active {
+    background: #cbf28a;
+    color: #122f2b;
+}
