@@ -3,7 +3,7 @@
 body{margin:0;background:#f5f6f1;color:var(--ink);font:16px/1.5 "Segoe UI",sans-serif}
 aside{position:fixed;inset:0 auto 0 0;width:235px;padding:32px 19px;background:white;border-right:1px solid var(--border);display:flex;flex-direction:column;gap:50px}
 strong{font-size:27px;letter-spacing:-1px}
-i{font-style:normal;color:#37785a;font-size:30px}
+i{font-style:normal;color:#741d1d;font-size:30px}
 nav a,.pill{display:block;color:inherit;text-decoration:none;padding:13px 15px;border-radius:12px;font-weight:600}
 nav a{margin-bottom:6px}
 nav a:hover,nav a.active{background:#e5f4cf}
